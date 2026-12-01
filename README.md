@@ -50,3 +50,11 @@ A modern, power-efficient AMOLED desk clock application built natively for Andro
 - **Target Platform:** Android 15 (API 35), Google Pixel 9a Landscape Display
 - **Minimum SDK:** Android 8.0 (API 26)
 - **Typography:** Pixelify Sans (Google Fonts) with Monospace fallback
+
+---
+
+## 🤖 AI & Tooling Credits
+
+This project was designed and built in collaboration with AI:
+- **AI Coding & Architecture Assistant:** **Antigravity** (Google DeepMind) — assisted with native Android/Jetpack Compose implementation, AMOLED burn-in protection logic, automated PowerPoint grid packaging, and Git workflow.
+- **AI Pixel Art & Concept Generation:** Used for generating and iterating on the 1-bit monochrome desk clock artwork, daytime/nighttime celestial widgets, and visual layout concepts.
